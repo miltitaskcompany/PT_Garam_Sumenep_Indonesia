@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PT Garam Sumenep Indonesia | Pabrik Garam Industri di Sumenep, Madura</title>
+<meta name="description" content="PT Garam Sumenep Indonesia membangun pabrik garam industri berkapasitas 330.000 ton per tahun di Sumenep, Madura, dari bahan baku air laut dengan teknologi membran dan MVR.">
+<meta name="theme-color" content="#062B43">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PT Garam Sumenep Indonesia">
+<meta property="og:title" content="PT Garam Sumenep Indonesia | Pabrik Garam Industri di Sumenep, Madura">
+<meta property="og:description" content="Pabrik garam industri berkapasitas 330.000 ton per tahun, dari air laut Sumenep untuk kemandirian industri nasional.">
+<meta property="og:locale" content="id_ID">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/logo.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"PT Garam Sumenep Indonesia","email":"garsumindonesia@gmail.com","logo":"img/logo.png","address":{"@type":"PostalAddress","streetAddress":"Kawasan Pantai Matahari, Dusun Aeng Nyior, Desa Bluto","addressLocality":"Sumenep","addressRegion":"Jawa Timur","addressCountry":"ID"}}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Manrope:wght@300;400;500;600;700;800&display=swap">
+<style>
+html{color-scheme:light}
+[hidden]{display:none!important}
+
+/* Layout: perjalanan visual dari laut ke industri. Bagian gelap (laut, mesin) dan terang (kristal garam) berganti, disambung tepi melengkung seperti gelombang. Foto bergeser halus saat di-scroll. */
+:root {
+  --navy: #062B43;
+  --ocean: #087EAA;
+  --aqua: #38BBD0;
+  --mist: #DDF4F4;
+  --sand: #D9C9AC;
+  --bg: #F7FAFA;
+  --bg-2: #DDF4F4;
+  --bg-3: #E8EFF1;
+  --fg: #0A2A3D;
+  --muted: #4B6674;
+  --line: rgba(6, 43, 67, .16);
+  --accent: #087EAA;
+  --display: 'DM Serif Display', Georgia, 'Times New Roman', serif;
+  --body: 'Manrope', 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #06202F; --bg-2: #08283A; --bg-3: #0A3045;
+    --fg: #E7F3F6; --muted: #9FB9C4; --line: rgba(221, 244, 244, .18); --accent: #38BBD0;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #06202F; --bg-2: #08283A; --bg-3: #0A3045;
+  --fg: #E7F3F6; --muted: #9FB9C4; --line: rgba(221, 244, 244, .18); --accent: #38BBD0;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--navy); color: var(--fg); font-family: var(--body); font-size: 1rem; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+h1, h2, h3, p, ul, ol, dl, figure, dd { margin: 0; }
+ul, ol { padding: 0; list-style: none; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.deep :focus-visible, .nav :focus-visible { outline-color: var(--aqua); }
+[id] { scroll-margin-top: 64px; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skip { position: absolute; left: -999px; top: 0; z-index: 100; background: #fff; color: #000; padding: .6rem 1rem; }
+.skip:focus { left: 8px; top: 8px; }
+
+.wrap {
+  width: 100%; max-width: 1180px; margin-left: auto; margin-right: auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+.cube { width: 1em; height: 1em; display: block; }
+
+/* Tipografi */
+h2 { font-family: var(--display); font-weight: 400; font-size: clamp(2.4rem, 6.2vw, 5.2rem); line-height: 1; letter-spacing: -.01em; text-wrap: balance; }
+h2 em, h1 em { font-style: italic; color: var(--accent); }
+.deep h2 { color: #fff; }
+.deep h2 em { color: var(--aqua); }
+h3 { font-family: var(--display); font-weight: 400; font-size: 1.55rem; line-height: 1.15; }
+.label { display: flex; align-items: center; gap: .8rem; margin-bottom: 1.4rem; font-size: .72rem; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: var(--accent); }
+.label::before { content: ""; width: 2.2rem; height: 1px; background: currentColor; }
+.deep .label { color: var(--aqua); }
+.lede { font-size: clamp(1.08rem, 2.2vw, 1.3rem); line-height: 1.6; }
+.muted { color: var(--muted); }
+
+/* Animasi dasar */
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes fadeup { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+@keyframes rise { from { transform: translateY(108%); } to { transform: none; } }
+@keyframes zoom { from { transform: scale(1); } to { transform: scale(1.12); } }
+@keyframes wave { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@keyframes drift { 0% { transform: translate3d(-5%, -3%, 0) scale(1); } 100% { transform: translate3d(7%, 5%, 0) scale(1.18); } }
+@keyframes floaty { 0%, 100% { transform: translateY(0) rotate(var(--r, 0deg)); } 50% { transform: translateY(-20px) rotate(calc(var(--r, 0deg) + 28deg)); } }
+@keyframes sdot { 0% { transform: translateY(0); opacity: 0; } 30% { opacity: 1; } 100% { transform: translateY(46px); opacity: 0; } }
+
+/* Scroll reveal (aktif hanya bila JavaScript berjalan) */
+.js .rv { opacity: 0; transform: translateY(30px); transition: opacity .9s cubic-bezier(.2, .7, .2, 1) var(--d, 0s), transform .9s cubic-bezier(.2, .7, .2, 1) var(--d, 0s); }
+.js .rv.in { opacity: 1; transform: none; }
+.js .rv-clip { clip-path: inset(0 0 92% 0);transition: clip-path 1.3s cubic-bezier(.7, 0, .2, 1) var(--d, 0s); }
+.js .rv-clip.in { clip-path: inset(0 0 0 0); }
+.ln { display: block; overflow: hidden; padding-bottom: .14em; margin-bottom: -.14em; }
+.ln > span { display: inline-block; }
+.js .sp .ln > span { transform: translateY(108%); transition: transform 1.1s cubic-bezier(.2, .7, .2, 1) calc(var(--i, 0) * .12s); }
+.js .sp.in .ln > span { transform: none; }
+
+/* Progres scroll */
+.progress { position: fixed; top: env(safe-area-inset-top, 0px); left: 0; width: 100%; height: 3px; z-index: 70; transform-origin: 0 50%; transform: scaleX(0); background: linear-gradient(90deg, var(--ocean), var(--aqua), var(--mist)); pointer-events: none; }
+
+/* Navigasi */
+.nav { position: fixed; top: 0; left: 0; right: 0; z-index: 50; padding-top: env(safe-area-inset-top, 0px); color: #fff; transition: background .45s, box-shadow .45s; animation: fade 1s .5s both; }
+.nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: 84px; transition: height .45s; }
+.nav.scrolled, .nav.open { background: rgba(6, 43, 67, .62); -webkit-backdrop-filter: blur(16px) saturate(1.3); backdrop-filter: blur(16px) saturate(1.3); box-shadow: 0 1px 0 rgba(221, 244, 244, .1); }
+.nav.scrolled .wrap { height: 60px; }
+.brand { display: flex; align-items: center; gap: .7rem; min-width: 0; text-decoration: none; color: #fff; }
+.brand .logo { width: 42px; height: 42px; flex: none; border-radius: 50%; }
+.brand span { display: flex; flex-direction: column; line-height: 1.15; min-width: 0; }
+.brand b { font-size: .92rem; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; white-space: nowrap; }
+.brand small { font-size: .64rem; font-weight: 600; letter-spacing: .26em; text-transform: uppercase; color: var(--aqua); }
+.links { display: none; gap: 2rem; }
+.links a { position: relative; padding: .4rem 0; font-size: .72rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; text-decoration: none; color: rgba(255, 255, 255, .76); transition: color .3s; }
+.links a::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px; background: var(--aqua); transform: scaleX(0); transform-origin: 0 50%; transition: transform .4s; }
+.links a:hover, .links a.active { color: #fff; }
+.links a:hover::after, .links a.active::after { transform: scaleX(1); }
+.burger { display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; width: 44px; height: 44px; padding: 0; border: 1px solid rgba(255, 255, 255, .3); border-radius: 50%; background: transparent; color: #fff; cursor: pointer; flex: none; }
+.burger i { display: block; width: 18px; height: 1.5px; background: currentColor; transition: transform .35s; }
+.nav.open .burger i:first-child { transform: translateY(3.75px) rotate(45deg); }
+.nav.open .burger i:last-child { transform: translateY(-3.75px) rotate(-45deg); }
+.menu { max-height: 80svh; overflow-y: auto; padding-bottom: 1.2rem; }
+.nav .menu .wrap, .nav.scrolled .menu .wrap { display: block; height: auto; }
+.menu a { display: block; padding: .55rem 0; font-family: var(--display); font-size: 2rem; text-decoration: none; border-top: 1px solid rgba(221, 244, 244, .12); }
+@media (min-width: 960px) { .links { display: flex; } .burger { display: none; } }
+
+/* Hero */
+.hero { position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: flex-end; min-height: clamp(640px, 92svh, 900px); color: #fff; background: var(--navy); }
+.hero-media { position: absolute; left: 0; right: 0; top: -12%; bottom: -12%; z-index: -4; }
+.hero-media img { width: 100%; height: 100%; object-fit: cover; animation: zoom 32s ease-in-out infinite alternate; transform-origin: 50% 60%; }
+.hero-grad { position: absolute; inset: 0; z-index: -3; background: linear-gradient(90deg, rgba(6, 43, 67, .72) 0%, rgba(6, 43, 67, .2) 62%, transparent 100%), linear-gradient(180deg, rgba(6, 43, 67, .55) 0%, rgba(6, 43, 67, .1) 38%, rgba(6, 43, 67, .86) 100%); }
+.hero-glow { position: absolute; z-index: -2; right: -10%; top: -10%; width: 70%; height: 80%; background: radial-gradient(closest-side, rgba(56, 187, 208, .38), transparent 72%); animation: drift 20s ease-in-out infinite alternate; pointer-events: none; }
+.grain { position: absolute; inset: 0; z-index: -1; pointer-events: none; opacity: .07; mix-blend-mode: overlay; background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .7 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>"); }
+.pt { position: absolute; z-index: -1; left: var(--x); top: var(--y); width: var(--s); height: var(--s); border: 1px solid rgba(221, 244, 244, .65); background: rgba(221, 244, 244, .14); transform: rotate(var(--r)); animation: floaty var(--d) ease-in-out infinite; pointer-events: none; }
+.hero-in { position: relative; z-index: 1; padding-top: clamp(7rem, 16vw, 11rem); padding-bottom: clamp(7.5rem, 12vw, 10.5rem); }
+.hero .tags { display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; font-size: .72rem; font-weight: 700; letter-spacing: .22em; text-transform: uppercase; color: var(--mist); }
+.hero .tags span + span::before { content: ""; display: inline-block; width: 6px; height: 6px; margin-right: 1.6rem; vertical-align: middle; background: var(--aqua); transform: rotate(45deg); }
+.hero h1 { margin: 1.4rem 0 1.6rem; font-family: var(--display); font-weight: 400; font-size: clamp(2.5rem, 9vw, 8rem); line-height: .96; letter-spacing: -.01em; }
+.hero h1 em { background: linear-gradient(90deg, #8EE3F0, #DDF4F4); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; color: transparent; padding-right: .06em; }
+.hero .ln > span { animation: rise 1.15s cubic-bezier(.2, .7, .2, 1) both; animation-delay: calc(.4s + var(--i) * .14s); }
+.hero .fi { animation: fadeup 1s ease both; animation-delay: calc(1s + var(--i, 0) * .14s); }
+.hero-sub { max-width: 34rem; font-size: clamp(1rem, 2vw, 1.2rem); line-height: 1.6; color: rgba(255, 255, 255, .88); }
+.hero-meta { display: flex; flex-wrap: wrap; gap: 1.4rem 3rem; margin-top: 2.4rem; }
+.hero-meta b { display: block; font-family: var(--display); font-weight: 400; font-size: clamp(1.9rem, 4vw, 2.7rem); line-height: 1; }
+.hero-meta span { font-size: .72rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--aqua); }
+.scroll-ind { position: absolute; z-index: 3; right: max(16px, env(safe-area-inset-right, 0px)); bottom: clamp(84px, 11vw, 140px); display: flex; flex-direction: column; align-items: center; gap: .8rem; text-decoration: none; color: var(--mist); animation: fade 1s 1.6s both; }
+.scroll-ind span { writing-mode: vertical-rl; font-size: .68rem; font-weight: 700; letter-spacing: .3em; text-transform: uppercase; }
+.scroll-ind i { position: relative; width: 1px; height: 56px; background: rgba(221, 244, 244, .35); overflow: hidden; }
+.scroll-ind i::after { content: ""; position: absolute; left: -1px; top: 0; width: 3px; height: 8px; border-radius: 2px; background: var(--aqua); animation: sdot 2.2s ease-in-out infinite; }
+.waves { position: absolute; z-index: 2; left: 0; right: 0; bottom: -1px; height: clamp(60px, 9vw, 130px); overflow: hidden; pointer-events: none; }
+.waves svg { position: absolute; left: 0; bottom: 0; width: 200%; height: 100%; animation: wave 42s linear infinite; }
+.waves .w2 { animation-duration: 28s; animation-direction: reverse; height: 82%; }
+.waves .w1 { fill: var(--bg-2); }
+.waves .w2 { fill: var(--aqua); opacity: .32; }
+
+/* Tepi melengkung antar-bagian */
+.edge { position: absolute; z-index: 3; left: 0; top: -1px; width: 100%; height: clamp(36px, 6vw, 84px); display: block; pointer-events: none; }
+.e-bg path { fill: var(--bg); }
+.e-bg3 path { fill: var(--bg-3); }
+.e-navy path { fill: var(--navy); }
+
+/* About */
+.about { position: relative; overflow: hidden; color: var(--fg); background: linear-gradient(180deg, var(--bg-2) 0%, var(--bg) 70%); padding: clamp(4rem, 9vw, 8rem) 0 clamp(5rem, 10vw, 9rem); }
+.about-grid { display: grid; gap: 3.5rem; grid-template-columns: minmax(0, 1fr); position: relative; }
+@media (min-width: 960px) { .about-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5rem; align-items: center; } }
+.about-text p + p { margin-top: 1rem; }
+.about-text h2 { margin-bottom: 1.8rem; }
+.ctx { display: grid; grid-template-columns: minmax(0, 1fr); margin-top: 2.4rem; border-top: 1px solid var(--line); }
+.ctx div { padding: 1.1rem 0; border-bottom: 1px solid var(--line); }
+.ctx b { display: block; font-family: var(--display); font-weight: 400; font-size: 2rem; line-height: 1.1; color: var(--accent); }
+.ctx span { font-size: .88rem; line-height: 1.5; color: var(--muted); display: block; }
+@media (min-width: 640px) { .ctx { grid-template-columns: repeat(3, minmax(0, 1fr)); } .ctx div { padding: 1.3rem 1.2rem 0 0; border-bottom: 0; } .ctx div + div { padding-left: 1.2rem; border-left: 1px solid var(--line); } }
+.contour { position: absolute; right: -6%; top: 4%; width: 62%; color: var(--accent); opacity: .24; pointer-events: none; }
+.about-media { position: relative; padding-bottom: 22%; }
+.am-main { width: 84%; margin-left: auto; aspect-ratio: 5 / 6; overflow: hidden; border-radius: 38% 6% 38% 6% / 26% 5% 26% 5%; background: var(--bg-3); }
+.am-main img { width: 100%; height: 100%; object-fit: cover; object-position: 62% 50%; }
+.am-sm-wrap { position: absolute; left: 0; bottom: 0; width: 44%; }
+.am-sm { aspect-ratio: 1; overflow: hidden; border-radius: 50%; border: 6px solid var(--bg); background: var(--bg-3); }
+.am-sm img { width: 100%; height: 100%; object-fit: cover; }
+.fl { position: absolute; z-index: 2; padding: .5rem .95rem; border-radius: 99px; background: rgba(255, 255, 255, .78); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); font-size: .68rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; color: #0A2A3D; white-space: nowrap; }
+.zoom img { transition: transform 1.4s cubic-bezier(.2, .7, .2, 1); }
+@media (hover: hover) { .zoom:hover img { transform: scale(1.04); } }
+
+/* Production journey */
+.journey { position: relative; overflow-x: clip; color: #fff; padding: clamp(6rem, 11vw, 10rem) 0 clamp(4rem, 8vw, 7rem); background: radial-gradient(60% 35% at 85% 12%, rgba(56, 187, 208, .2), transparent 70%), radial-gradient(50% 30% at 8% 70%, rgba(8, 126, 170, .3), transparent 70%), linear-gradient(180deg, var(--navy) 0%, #07405C 52%, var(--navy) 100%); }
+.j-head { display: grid; gap: 1.6rem; max-width: 52rem; }
+.j-head p { color: rgba(255, 255, 255, .8); max-width: 38rem; }
+.chips { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .4rem; }
+.chip { display: inline-block; padding: .4rem .95rem; border: 1px solid rgba(221, 244, 244, .3); border-radius: 99px; font-size: .7rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--mist); }
+.j-body { display: grid; gap: clamp(2rem, 6vw, 6rem); margin-top: 3.5rem; grid-template-columns: minmax(0, 1fr); }
+.j-sticky { display: none; }
+.j-steps { position: relative; padding-left: 2rem; --p: 0; }
+.j-steps::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 2px; background: rgba(221, 244, 244, .14); }
+.j-steps::after { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 2px; background: linear-gradient(180deg, var(--aqua), var(--ocean)); transform-origin: 50% 0; transform: scaleY(var(--p, 0)); }
+.step { position: relative; display: flex; flex-direction: column; justify-content: center; padding: 2.4rem 0; }
+.step::before { content: ""; position: absolute; left: -2rem; top: 3.4rem; width: 10px; height: 10px; margin-left: -4px; border-radius: 50%; background: var(--navy); border: 2px solid rgba(221, 244, 244, .35); transition: background .5s, border-color .5s, box-shadow .5s; }
+.step.act::before { background: var(--aqua); border-color: var(--aqua); box-shadow: 0 0 0 6px rgba(56, 187, 208, .2); }
+.num { font-family: var(--display); font-size: clamp(4.5rem, 11vw, 9rem); line-height: .9; color: transparent; -webkit-text-stroke: 1px rgba(134, 208, 242, .55); transition: color .6s, -webkit-text-stroke-color .6s; }
+.step.act .num { color: var(--aqua); -webkit-text-stroke-color: var(--aqua); }
+.step h3 { margin: 1.1rem 0 .6rem; font-size: clamp(1.7rem, 3vw, 2.3rem); color: #fff; }
+.step p { max-width: 30rem; color: rgba(255, 255, 255, .78); }
+.step-ph { position: relative; margin-top: 1.6rem; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 6px; }
+.step-ph img { width: 100%; height: 100%; object-fit: cover; }
+.step-ph::after, .j-stack figure::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6, 43, 67, .12), rgba(6, 43, 67, .55)), linear-gradient(135deg, rgba(56, 187, 208, .2), transparent 60%); }
+@media (min-width: 900px) {
+  .j-body { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); align-items: start; }
+  .j-sticky { display: block; position: sticky; top: 14vh; }
+  .j-stack { position: relative; height: min(66vh, 620px); overflow: hidden; border-radius: 6px 38% 6px 38% / 6px 22% 6px 22%; background: rgba(255, 255, 255, .05); }
+  .j-stack figure { position: absolute; inset: 0; opacity: 0; transform: scale(1.07); transition: opacity 1s ease, transform 1.6s cubic-bezier(.2, .7, .2, 1); }
+  .j-stack figure.on { opacity: 1; transform: none; }
+  .j-stack img { width: 100%; height: 100%; object-fit: cover; }
+  .j-cap { margin-top: 1rem; font-size: .72rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--aqua); }
+  .step { min-height: 66vh; padding: 3rem 0; }
+  .step::before { top: 50%; }
+  .step-ph { display: none; }
+}
+
+/* Products */
+.products { position: relative; color: var(--fg); background: linear-gradient(180deg, var(--bg) 0%, var(--bg-3) 100%); padding: clamp(6rem, 11vw, 10rem) 0 clamp(4.5rem, 9vw, 8rem); }
+.p-head { max-width: 46rem; }
+.p-head p { margin-top: 1.4rem; }
+.p-grid { display: grid; gap: 1.2rem; margin-top: 3rem; grid-template-columns: minmax(0, 1fr); }
+.p-card { position: relative; isolation: isolate; overflow: hidden; border-radius: 6px; color: #fff; aspect-ratio: 4 / 3; }
+.p-card img { position: absolute; inset: 0; z-index: -2; width: 100%; height: 100%; object-fit: cover; transition: transform 1.4s cubic-bezier(.2, .7, .2, 1); }
+.p-card::after { content: ""; position: absolute; inset: 0; z-index: -1; background: var(--ov); transition: opacity .7s; }
+.p-big { --ov: linear-gradient(180deg, rgba(6, 43, 67, 0) 30%, rgba(6, 43, 67, .88) 100%), linear-gradient(135deg, rgba(8, 126, 170, .22), transparent 55%); }
+.p-mid { --ov: linear-gradient(180deg, rgba(8, 126, 170, 0) 28%, rgba(8, 86, 120, .9) 100%), linear-gradient(315deg, rgba(56, 187, 208, .28), transparent 55%); }
+.p-lab { position: absolute; left: 0; right: 0; bottom: 0; padding: 1.5rem; transition: transform .7s cubic-bezier(.2, .7, .2, 1); }
+.p-lab::before { content: ""; display: block; width: 3rem; height: 1px; margin-bottom: 1rem; background: var(--aqua); transition: width .7s, background .7s; }
+.p-lab small { display: block; font-size: .68rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--mist); }
+.p-lab h3 { margin: .3rem 0 .4rem; font-size: clamp(1.8rem, 3.4vw, 2.6rem); }
+.p-lab p { max-width: 22rem; font-size: .95rem; line-height: 1.5; color: rgba(255, 255, 255, .86); }
+@media (hover: hover) {
+  .p-card:hover img { transform: scale(1.05); }
+  .p-card:hover::after { opacity: .72; }
+  .p-card:hover .p-lab { transform: translateY(-8px); }
+  .p-card:hover .p-lab::before { width: 6rem; background: var(--mist); }
+}
+@media (min-width: 860px) {
+  .p-grid { grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 1.6rem; align-items: start; }
+  .p-big { grid-column: 1 / 8; aspect-ratio: 5 / 4; }
+  .p-mid { grid-column: 8 / 13; aspect-ratio: 4 / 5; margin-top: 6rem; }
+}
+.p-info { display: grid; margin-top: 3.2rem; border-top: 1px solid var(--line); grid-template-columns: minmax(0, 1fr); }
+.p-info > div { padding: 1.6rem 0; border-bottom: 1px solid var(--line); }
+.p-info b { display: block; font-family: var(--display); font-weight: 400; font-size: clamp(2.6rem, 6vw, 4.2rem); line-height: 1; color: var(--accent); }
+.p-info h3 { font-size: 1.5rem; color: var(--accent); }
+.p-info span, .p-info p { display: block; margin-top: .5rem; font-size: .92rem; line-height: 1.55; color: var(--muted); }
+.tagrow { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .9rem; }
+.tag { padding: .35rem .9rem; border: 1px solid var(--line); border-radius: 99px; font-size: .78rem; font-weight: 700; letter-spacing: .06em; }
+@media (min-width: 760px) { .p-info { grid-template-columns: repeat(3, minmax(0, 1fr)); } .p-info > div { padding: 2rem 1.6rem 0 0; border-bottom: 0; } .p-info > div + div { padding-left: 1.6rem; border-left: 1px solid var(--line); } }
+.ship { display: grid; gap: 2rem; margin-top: clamp(4rem, 8vw, 6.5rem); align-items: center; grid-template-columns: minmax(0, 1fr); }
+.ship h3 { font-size: clamp(2rem, 4.4vw, 3.2rem); line-height: 1.05; margin-bottom: 1rem; }
+.ship-img { position: relative; aspect-ratio: 16 / 10; overflow: hidden; border-radius: 6px 38% 6px 38% / 6px 30% 6px 30%; background: var(--bg-3); }
+.ship-img img { width: 100%; height: 100%; object-fit: cover; }
+.ship-img::after { content: ""; position: absolute; inset: 0; background: linear-gradient(135deg, rgba(8, 126, 170, .3), rgba(56, 187, 208, .08) 60%); pointer-events: none; }
+@media (min-width: 860px) { .ship { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 4rem; } }
+
+/* Capabilities */
+.cap { position: relative; overflow: hidden; color: #fff; padding: clamp(6rem, 11vw, 10rem) 0 clamp(5rem, 10vw, 9rem); background: radial-gradient(50% 40% at 12% 8%, rgba(56, 187, 208, .22), transparent 70%), radial-gradient(45% 35% at 92% 82%, rgba(8, 126, 170, .34), transparent 70%), var(--navy); }
+.cap-glow { position: absolute; left: 30%; top: 25%; width: 60vw; height: 60vw; max-width: 720px; max-height: 720px; border-radius: 50%; background: radial-gradient(closest-side, rgba(56, 187, 208, .16), transparent 72%); pointer-events: none; animation: drift 24s ease-in-out infinite alternate; }
+.cap .wrap { position: relative; }
+.pano { position: relative; margin-top: 3rem; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 6px; background: rgba(255, 255, 255, .05); }
+.pano img { position: absolute; left: 0; top: -10%; width: 100%; height: 120%; object-fit: cover; will-change: transform; }
+.pano::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(6, 43, 67, 0) 40%, rgba(6, 43, 67, .8) 100%), radial-gradient(60% 60% at 15% 90%, rgba(56, 187, 208, .25), transparent 70%); }
+.pano figcaption { position: absolute; z-index: 2; left: 1.2rem; bottom: 1rem; font-size: .7rem; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: var(--mist); }
+@media (min-width: 640px) { .pano { aspect-ratio: 16 / 8; } }
+@media (min-width: 1000px) { .pano { aspect-ratio: 21 / 9; } }
+.stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.4rem 1.6rem; margin-top: 3.5rem; }
+.stat { padding-top: 1.1rem; border-top: 1px solid rgba(221, 244, 244, .22); min-width: 0; }
+.stat b { display: block; font-family: var(--display); font-weight: 400; font-size: clamp(2.2rem, 5.2vw, 4.4rem); line-height: 1; font-variant-numeric: tabular-nums; }
+.stat u { display: block; margin-top: .5rem; text-decoration: none; font-size: .72rem; font-weight: 800; letter-spacing: .18em; text-transform: uppercase; color: var(--aqua); }
+.stat b .cnt { display: inline; margin: 0; font-size: inherit; line-height: inherit; color: inherit; }
+.stat span { display: block; margin-top: .3rem; font-size: .88rem; line-height: 1.45; color: rgba(255, 255, 255, .72); }
+@media (min-width: 900px) { .stats { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 2rem; } }
+.cap-foot { display: grid; gap: 1.6rem; margin-top: 3.5rem; padding-top: 2rem; border-top: 1px solid rgba(221, 244, 244, .18); grid-template-columns: minmax(0, 1fr); }
+.cap-foot p { max-width: 36rem; color: rgba(255, 255, 255, .8); }
+.cap-foot small { display: block; margin-bottom: .4rem; font-size: .7rem; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; color: var(--aqua); }
+@media (min-width: 860px) { .cap-foot { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3rem; } }
+
+/* Quality */
+.quality { position: relative; color: var(--fg); background: linear-gradient(180deg, var(--bg-2) 0%, var(--bg) 85%); padding: clamp(6rem, 11vw, 10rem) 0 clamp(5rem, 10vw, 9rem); }
+.q-grid { display: grid; gap: 3.5rem; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 960px) { .q-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5rem; align-items: center; } }
+.q-media { position: relative; padding-bottom: 20%; }
+.qm-main { width: 88%; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 6px 40% 6px 40% / 6px 32% 6px 32%; -webkit-mask-image: linear-gradient(180deg, #000 74%, transparent 100%); mask-image: linear-gradient(180deg, #000 74%, transparent 100%); background: var(--bg-3); }
+.qm-main img { width: 100%; height: 100%; object-fit: cover; }
+.qm-sm-wrap { position: absolute; right: 0; bottom: 0; width: 46%; }
+.qm-sm { aspect-ratio: 1; overflow: hidden; border-radius: 50% 50% 50% 8%; border: 6px solid var(--bg); background: var(--bg-3); }
+.qm-sm img { width: 100%; height: 100%; object-fit: cover; }
+.q-text h2 { margin-bottom: 1.6rem; }
+.commit { margin-top: 2rem; }
+.commit li { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 1rem; padding: 1.2rem 0; border-top: 1px solid var(--line); }
+.commit li:last-child { border-bottom: 1px solid var(--line); }
+.commit svg { width: 32px; height: 32px; color: var(--accent); }
+.commit h3 { font-size: 1.35rem; }
+.commit p { margin-top: .2rem; font-size: .95rem; line-height: 1.55; color: var(--muted); }
+
+/* Closing */
+.closing { position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: center; min-height: clamp(34rem, 84svh, 54rem); color: #fff; background: var(--navy); padding: clamp(7rem, 12vw, 10rem) 0 clamp(4rem, 8vw, 6rem); }
+.close-media { position: absolute; left: 0; right: 0; top: -10%; bottom: -10%; z-index: -3; }
+.close-media img { width: 100%; height: 100%; object-fit: cover; }
+.close-grad { position: absolute; inset: 0; z-index: -2; background: linear-gradient(180deg, rgba(6, 43, 67, .92) 0%, rgba(6, 43, 67, .42) 45%, rgba(8, 126, 170, .5) 100%); }
+.close-glow { position: absolute; z-index: -1; left: -10%; bottom: -20%; width: 70%; height: 80%; background: radial-gradient(closest-side, rgba(56, 187, 208, .4), transparent 72%); animation: drift 22s ease-in-out infinite alternate; pointer-events: none; }
+.closing h2 { max-width: 14ch; font-size: clamp(2.6rem, 8vw, 6.6rem); }
+.closing .lede { max-width: 34rem; margin-top: 1.6rem; color: rgba(255, 255, 255, .9); }
+.mail { margin-top: 2.4rem; display: flex; flex-wrap: wrap; align-items: center; gap: .8rem 1.4rem; padding-top: 1.4rem; border-top: 1px solid rgba(221, 244, 244, .3); max-width: 40rem; }
+.mail small { flex: 1 0 100%; font-size: .7rem; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; color: var(--aqua); }
+.mail-addr { font-family: var(--display); font-size: clamp(1.25rem, 4.6vw, 2rem); text-decoration: none; overflow-wrap: anywhere; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .5s; }
+.mail-addr:hover { background-size: 100% 1px; }
+.copy { appearance: none; padding: .6rem 1.2rem; border: 1px solid rgba(255, 255, 255, .45); border-radius: 99px; background: transparent; color: #fff; font: 700 .78rem var(--body); letter-spacing: .08em; cursor: pointer; transition: background .3s, transform .2s; }
+.copy:hover { background: rgba(255, 255, 255, .14); }
+.copy:active { transform: scale(.96); }
+
+/* Footer */
+.foot { background: #041E30; color: rgba(255, 255, 255, .72); font-size: .9rem; }
+.foot-grid { display: grid; gap: 2rem; padding-top: 3rem; padding-bottom: 2rem; grid-template-columns: minmax(0, 1fr); }
+.foot a { text-decoration: none; }
+.foot a:hover { color: #fff; }
+.foot h4 { margin: 0 0 .6rem; font-size: .68rem; font-weight: 800; letter-spacing: .2em; text-transform: uppercase; color: var(--aqua); }
+.foot nav { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; }
+.foot-bot { padding-top: 1.2rem; padding-bottom: 1.6rem; border-top: 1px solid rgba(221, 244, 244, .12); font-size: .8rem; color: rgba(255, 255, 255, .5); }
+@media (min-width: 860px) { .foot-grid { grid-template-columns: 1.3fr 1.3fr 1fr; gap: 3rem; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .rv, .js .rv-clip, .js .sp .ln > span { opacity: 1 !important; transform: none !important; clip-path: none !important; }
+}
+</style>
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="cube" viewBox="0 0 32 32">
+    <path d="M16 3 28 10v12L16 29 4 22V10z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+    <path d="M4 10l12 7 12-7M16 17v12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </symbol>
+  <symbol id="wv" viewBox="0 0 2880 120" preserveAspectRatio="none">
+    <path d="M0 60C240 0 480 0 720 60S1200 120 1440 60 1680 0 2160 60 2640 120 2880 60V120H0Z"/>
+  </symbol>
+</svg>
+
+<a class="skip" href="#main">Lewati ke konten</a>
+<div class="progress" id="prog" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#home" aria-label="PT Garam Sumenep Indonesia, ke atas"><img class="logo" src="img/logo.png" width="170" height="170" alt=""><span><b>PT Garam Sumenep</b><small>Indonesia</small></span></a>
+    <nav class="links" aria-label="Navigasi utama">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#production">Production</a>
+      <a href="#products">Products</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="burger" id="burger" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="menu"><i></i><i></i></button>
+  </div>
+  <div class="menu" id="menu" hidden>
+    <div class="wrap">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#production">Production</a>
+      <a href="#products">Products</a>
+      <a href="#capabilities">Capabilities</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero deep" id="home">
+  <div class="hero-media" data-speed="0.2" data-range="0.1"><img src="img/hero.webp" width="1080" height="574" alt="Pemandangan udara laut biru kehijauan dengan perairan dangkal yang jernih" fetchpriority="high"></div>
+  <div class="hero-grad"></div>
+  <div class="hero-glow"></div>
+  <div class="grain"></div>
+  <span class="pt" style="--x:8%;--y:22%;--s:8px;--d:14s;--r:20deg"></span>
+  <span class="pt" style="--x:22%;--y:60%;--s:5px;--d:11s;--r:45deg"></span>
+  <span class="pt" style="--x:38%;--y:16%;--s:6px;--d:16s;--r:10deg"></span>
+  <span class="pt" style="--x:52%;--y:48%;--s:9px;--d:18s;--r:30deg"></span>
+  <span class="pt" style="--x:66%;--y:20%;--s:5px;--d:12s;--r:60deg"></span>
+  <span class="pt" style="--x:78%;--y:58%;--s:7px;--d:15s;--r:15deg"></span>
+  <span class="pt" style="--x:90%;--y:30%;--s:6px;--d:13s;--r:40deg"></span>
+  <span class="pt" style="--x:46%;--y:74%;--s:5px;--d:17s;--r:25deg"></span>
+  <div class="wrap hero-in">
+    <p class="tags fi" style="--i:0"><span>Industrial Salt Company</span><span>Sumenep · Madura</span></p>
+    <h1>
+      <span class="ln"><span style="--i:0">Tempat Laut</span></span>
+      <span class="ln"><span style="--i:1">Menjadi <em>Sesuatu</em></span></span>
+      <span class="ln"><span style="--i:2">yang Esensial.</span></span>
+    </h1>
+    <p class="hero-sub fi" style="--i:1">PT Garam Sumenep Indonesia mengolah air laut Sumenep menjadi garam industri, untuk kemandirian industri nasional.</p>
+    <div class="hero-meta fi" style="--i:2">
+      <div><b>330.000</b><span>ton per tahun</span></div>
+      <div><b>98%</b><span>kemurnian NaCl</span></div>
+    </div>
+  </div>
+  <a class="scroll-ind" href="#about" aria-label="Scroll ke bawah"><span>Scroll</span><i></i></a>
+  <div class="waves" aria-hidden="true">
+    <svg class="w2" viewBox="0 0 2880 120" preserveAspectRatio="none"><use href="#wv"/></svg>
+    <svg class="w1" viewBox="0 0 2880 120" preserveAspectRatio="none"><use href="#wv"/></svg>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <svg class="contour" data-speed="-0.12" data-range="0.3" viewBox="0 0 800 360" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+    <path d="M0 70C120 30 220 110 340 70S560 20 800 80"/>
+    <path d="M0 110C120 70 220 150 340 110S560 60 800 120"/>
+    <path d="M0 150C120 110 220 190 340 150S560 100 800 160"/>
+    <path d="M0 190C120 150 220 230 340 190S560 140 800 200"/>
+    <path d="M0 230C120 190 220 270 340 230S560 180 800 240"/>
+  </svg>
+  <div class="wrap about-grid">
+    <div class="about-text">
+      <p class="label rv">01 / About The Company</p>
+      <h2 class="sp rv-h"><span class="ln"><span style="--i:0">Rooted In The Sea.</span></span><span class="ln"><span style="--i:1"><em>Driven</em> By Industry.</span></span></h2>
+      <p class="lede rv" style="--d:.1s">Garam industri adalah komoditas strategis nasional, tetapi kebutuhannya masih banyak dipenuhi lewat impor karena garam lokal belum memenuhi standar. PT Garam Sumenep Indonesia mendirikan pabrik garam industri untuk mengurangi ketergantungan itu.</p>
+      <p class="rv" style="--d:.2s">Pabrik berada di Kawasan Pantai Matahari, Dusun Aeng Nyior, Desa Bluto, Kabupaten Sumenep, dengan kapasitas 330.000 ton per tahun. Lokasi dipilih karena lahan dekat pantai dan pelabuhan laut, serta dukungan pemerintah daerah.</p>
+      <dl class="ctx rv" style="--d:.25s">
+        <div><dt class="sr">Target</dt><dd><b>2027</b><span>Target pemerintah untuk swasembada garam nasional.</span></dd></div>
+        <div><dt class="sr">Mutu</dt><dd><b>Mutu</b><span>Industri farmasi serta makanan dan minuman menuntut standar tinggi.</span></dd></div>
+        <div><dt class="sr">Impor</dt><dd><b>Impor</b><span>Pabrik ini didirikan untuk mengurangi impor garam industri.</span></dd></div>
+      </dl>
+    </div>
+    <div class="about-media">
+      <span class="fl" style="top:5%;left:0">Sumenep · Madura</span>
+      <figure class="am-main zoom rv-clip"><img src="img/gedung.webp" width="1132" height="473" alt="Gedung kantor berfasad kaca dengan langit biru" loading="lazy"></figure>
+      <div class="am-sm-wrap" data-speed="0.1" data-range="0.2">
+        <figure class="am-sm zoom rv-clip" style="--d:.25s"><img src="img/tambak.webp" width="1080" height="604" alt="Pekerja mengumpulkan garam di tambak" loading="lazy"></figure>
+      </div>
+      <span class="fl" style="bottom:4%;right:0">Seawater to Salt</span>
+    </div>
+  </div>
+</section>
+
+<section class="journey deep" id="production">
+  <svg class="edge e-bg" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V40C1240 88 1020 72 800 44S340 6 0 48Z"/></svg>
+  <div class="wrap">
+    <div class="j-head">
+      <p class="label rv">02 / Our Production Journey</p>
+      <h2 class="sp"><span class="ln"><span style="--i:0">From Seawater</span></span><span class="ln"><span style="--i:1">To <em>Industrial</em> Salt.</span></span></h2>
+      <p class="rv" style="--d:.1s">Pabrik mengolah air laut melalui empat unit proses dengan teknologi membran dan MVR.</p>
+      <div class="chips rv" style="--d:.15s"><span class="chip">Teknologi membran</span><span class="chip">Teknologi MVR</span><span class="chip">Bahan baku air laut</span></div>
+    </div>
+
+    <div class="j-body" id="jb">
+      <div class="j-sticky" aria-hidden="false">
+        <div class="j-stack">
+          <figure class="on"><img src="img/air.webp" width="948" height="1405" alt="Air mengalir deras dari bibir saluran di dalam bangunan" loading="lazy"></figure>
+          <figure><img src="img/konveyor.webp" width="948" height="1333" alt="Konveyor ulir berisi garam basah" loading="lazy"></figure>
+          <figure><img src="img/dryer.webp" width="948" height="1354" alt="Drum putar besar berwarna perak di dalam hall produksi" loading="lazy"></figure>
+          <figure><img src="img/hall.webp" width="1080" height="624" alt="Hall pengolahan garam dengan konveyor dan timbunan garam putih" loading="lazy" style="object-position:25% 50%"></figure>
+        </div>
+        <p class="j-cap" id="jcap">Aliran air di area pabrik</p>
+      </div>
+
+      <ol class="j-steps">
+        <li class="step act" data-cap="Aliran air di area pabrik">
+          <span class="num">01</span>
+          <h3>Pemurnian bahan baku</h3>
+          <p>Air laut, bahan baku utama pabrik, dimurnikan lebih dulu sebelum masuk ke tahap berikutnya.</p>
+          <figure class="step-ph"><img src="img/air.webp" width="948" height="1405" alt="Air mengalir deras dari bibir saluran di dalam bangunan" loading="lazy"></figure>
+        </li>
+        <li class="step" data-cap="Konveyor ulir pembawa garam">
+          <span class="num">02</span>
+          <h3>Peningkatan konsentrasi garam</h3>
+          <p>Kandungan garam dalam larutan dinaikkan agar siap dikristalkan.</p>
+          <figure class="step-ph"><img src="img/konveyor.webp" width="948" height="1333" alt="Konveyor ulir berisi garam basah" loading="lazy"></figure>
+        </li>
+        <li class="step" data-cap="Drum putar di hall produksi">
+          <span class="num">03</span>
+          <h3>Pengkristalan garam</h3>
+          <p>Larutan pekat diubah menjadi kristal garam.</p>
+          <figure class="step-ph"><img src="img/dryer.webp" width="948" height="1354" alt="Drum putar besar berwarna perak di dalam hall produksi" loading="lazy"></figure>
+        </li>
+        <li class="step" data-cap="Hall pengolahan garam">
+          <span class="num">04</span>
+          <h3>Sizing &amp; finishing</h3>
+          <p>Kristal diatur ukuran butirnya dan diselesaikan menjadi garam industri berkemurnian NaCl 98%.</p>
+          <figure class="step-ph"><img src="img/hall.webp" width="1080" height="624" alt="Hall pengolahan garam dengan konveyor dan timbunan garam putih" loading="lazy" style="object-position:25% 50%"></figure>
+        </li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="products" id="products">
+  <svg class="edge e-navy" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V40C1240 88 1020 72 800 44S340 6 0 48Z"/></svg>
+  <div class="wrap">
+    <div class="p-head">
+      <p class="label rv">03 / Our Products &amp; Applications</p>
+      <h2 class="sp"><span class="ln"><span style="--i:0">Purity,</span></span><span class="ln"><span style="--i:1">Grain By <em>Grain.</em></span></span></h2>
+      <p class="lede rv" style="--d:.1s">Garam industri adalah produk utama pabrik, dengan kemurnian NaCl 98%. Air demin dihasilkan sebagai produk samping.</p>
+    </div>
+    <div class="p-grid">
+      <article class="p-card p-big rv-clip">
+        <img src="img/krosok.webp" width="912" height="549" alt="Kristal garam krosok putih di telapak tangan, di dalam karung biru" loading="lazy">
+        <div class="p-lab"><small>Produk utama</small><h3>Garam Krosok</h3><p>Butiran kristal besar, kemurnian NaCl 98%.</p></div>
+      </article>
+      <article class="p-card p-mid rv-clip" style="--d:.2s">
+        <img src="img/halus.webp" width="1423" height="948" alt="Garam halus berbutir kecil dari jarak dekat" loading="lazy">
+        <div class="p-lab"><small>Produk utama</small><h3>Garam Halus</h3><p>Butiran kristal halus, kemurnian NaCl 98%.</p></div>
+      </article>
+    </div>
+    <div class="p-info rv">
+      <div><b>98%</b><span>Kemurnian NaCl garam industri.</span></div>
+      <div><h3>Air demin</h3><p>Dihasilkan sebagai produk samping proses.</p></div>
+      <div><h3>Aplikasi</h3><p>Sektor yang menuntut mutu tinggi, antara lain:</p><div class="tagrow"><span class="tag">Farmasi</span><span class="tag">Makanan dan minuman</span></div></div>
+    </div>
+    <div class="ship">
+      <div class="rv">
+        <p class="label">Delivery</p>
+        <h3>From The Plant, To Industry.</h3>
+        <p class="muted">Garam dikemas dalam karung dan dikirim ke industri pengguna.</p>
+      </div>
+      <figure class="ship-img zoom rv-clip" style="--d:.15s"><img src="img/karung.webp" width="668" height="342" alt="Tumpukan karung biru berisi garam di dalam kontainer" loading="lazy"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="cap deep" id="capabilities">
+  <svg class="edge e-bg3" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V40C1240 88 1020 72 800 44S340 6 0 48Z"/></svg>
+  <div class="cap-glow" data-speed="0.25" data-range="0.3"></div>
+  <div class="wrap">
+    <p class="label rv">04 / Facilities &amp; Industrial Capability</p>
+    <h2 class="sp"><span class="ln"><span style="--i:0">Built For</span></span><span class="ln"><span style="--i:1"><em>Industrial</em> Demands.</span></span></h2>
+    <figure class="pano rv-clip">
+      <img data-speed="0.12" data-range="0.1" src="img/hall.webp" width="1080" height="624" alt="Hall pengolahan garam dengan mesin berwarna oranye dan timbunan garam putih" loading="lazy">
+      <figcaption>Hall pengolahan garam</figcaption>
+    </figure>
+    <div class="stats">
+      <div class="stat rv"><b class="cnt" data-count="330000">330.000</b><u>ton per tahun</u><span>Kapasitas pabrik</span></div>
+      <div class="stat rv" style="--d:.1s"><b><span class="cnt" data-count="98">98</span>%</b><u>NaCl</u><span>Kemurnian garam industri</span></div>
+      <div class="stat rv" style="--d:.2s"><b class="cnt" data-count="20">20</b><u>bulan</u><span>Masa konstruksi</span></div>
+      <div class="stat rv" style="--d:.3s"><b class="cnt" data-count="18">18</b><u>tahun</u><span>Perkiraan usia operasi pabrik</span></div>
+    </div>
+    <div class="cap-foot">
+      <div class="rv"><small>Teknologi</small><p>Air laut sebagai bahan baku utama, diolah dengan teknologi membran dan MVR melalui empat unit: pemurnian bahan baku, peningkatan konsentrasi garam, pengkristalan garam, serta sizing and finishing.</p></div>
+      <div class="rv" style="--d:.1s"><small>Lokasi</small><p>Kawasan Pantai Matahari, Dusun Aeng Nyior, Desa Bluto, Kabupaten Sumenep, Jawa Timur.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="quality" id="quality">
+  <svg class="edge e-navy" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V40C1240 88 1020 72 800 44S340 6 0 48Z"/></svg>
+  <div class="wrap q-grid">
+    <div class="q-media">
+      <figure class="qm-main zoom rv-clip"><img src="img/lab1.webp" width="1080" height="594" alt="Petugas laboratorium mengoperasikan alat titrasi untuk menguji kadar NaCl" loading="lazy"></figure>
+      <div class="qm-sm-wrap" data-speed="0.1" data-range="0.2">
+        <figure class="qm-sm zoom rv-clip" style="--d:.25s"><img src="img/lab2.webp" width="1080" height="602" alt="Sampel garam dalam kantong plastik di samping timbangan analitik" loading="lazy"></figure>
+      </div>
+    </div>
+    <div class="q-text">
+      <p class="label rv">05 / Quality &amp; Commitment</p>
+      <h2 class="sp"><span class="ln"><span style="--i:0">Quality Is More</span></span><span class="ln"><span style="--i:1">Than A <em>Standard.</em></span></span></h2>
+      <p class="lede rv" style="--d:.1s">Kontrol mutu di laboratorium memastikan garam sesuai kemurnian yang ditargetkan: NaCl 98%, dengan standar kualitas nasional dan internasional sebagai acuan.</p>
+      <ul class="commit">
+        <li class="rv"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3l11 4v8c0 7-4.6 11.6-11 14C9.600 26.600 5 22 5 15V7z"/><path d="M11 15.500l3.600 3.600L21.500 12"/></svg><div><h3>Standar kualitas</h3><p>Pabrik garam industri dengan standar kualitas nasional dan internasional.</p></div></li>
+        <li class="rv" style="--d:.08s"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 4v18"/><path d="M8.500 15L16 22.500 23.500 15"/><path d="M6 27.500h20"/></svg><div><h3>Kurangi impor</h3><p>Mengurangi ketergantungan Indonesia pada impor garam industri.</p></div></li>
+        <li class="rv" style="--d:.16s"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 27h22"/><path d="M8 27V19"/><path d="M14 27V14"/><path d="M20 27V9"/><path d="M26 27V4.500"/></svg><div><h3>Nilai tambah lokal</h3><p>Meningkatkan nilai tambah ekonomi di daerah sekitar pabrik.</p></div></li>
+        <li class="rv" style="--d:.24s"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="11" r="4.200"/><path d="M4 27c0-5 3.600-8 8-8s8 3 8 8"/><circle cx="23" cy="12" r="3.200"/><path d="M23 19.500c3 .4 5 2.800 5 6.500"/></svg><div><h3>Tenaga kerja lokal</h3><p>Membuka lapangan kerja bagi masyarakat setempat.</p></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="closing deep" id="contact">
+  <svg class="edge e-bg" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 0H1440V40C1240 88 1020 72 800 44S340 6 0 48Z"/></svg>
+  <div class="close-media" data-speed="0.15" data-range="0.08"><img src="img/laut.webp" width="1080" height="599" alt="Hamparan laut yang tenang dengan garis cakrawala" loading="lazy"></div>
+  <div class="close-grad"></div>
+  <div class="close-glow"></div>
+  <div class="grain"></div>
+  <div class="wrap">
+    <h2 class="sp"><span class="ln"><span style="--i:0">Rooted In Nature.</span></span><span class="ln"><span style="--i:1">Made For The <em>Future.</em></span></span></h2>
+    <p class="lede rv" style="--d:.1s">PT Garam Sumenep Indonesia mengolah air laut Sumenep menjadi garam industri, untuk mengurangi ketergantungan impor dan menguatkan industri nasional.</p>
+    <div class="mail rv" style="--d:.2s">
+      <small>Contact</small>
+      <a class="mail-addr" href="mailto:garsumindonesia@gmail.com" id="mailaddr">garsumindonesia@gmail.com</a>
+      <button class="copy" id="copy" type="button">Salin email</button>
+      <span class="sr" id="copied" aria-live="polite"></span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot deep">
+  <div class="wrap foot-grid">
+    <div>
+      <a class="brand" href="#home" aria-label="PT Garam Sumenep Indonesia, ke atas"><img class="logo" src="img/logo.png" width="170" height="170" alt=""><span><b>PT Garam Sumenep</b><small>Indonesia</small></span></a>
+    </div>
+    <div>
+      <h4>Lokasi</h4>
+      <p>Kawasan Pantai Matahari, Dusun Aeng Nyior, Desa Bluto, Kabupaten Sumenep, Jawa Timur.</p>
+      <h4 style="margin-top:1rem">Email</h4>
+      <p>garsumindonesia@gmail.com</p>
+    </div>
+    <div>
+      <h4>Navigasi</h4>
+      <nav aria-label="Navigasi footer"><a href="#about">About</a><a href="#production">Production</a><a href="#products">Products</a><a href="#capabilities">Capabilities</a><a href="#contact">Contact</a></nav>
+    </div>
+  </div>
+  <div class="wrap foot-bot">&copy; 2026 PT Garam Sumenep Indonesia. All rights reserved.</div>
+</footer>
+
+<script>
+(function () {
+  var rm = window.matchMedia('(prefers-reduced-motion: reduce)');
+  function $(s) { return document.querySelector(s); }
+  function $$(s) { return Array.prototype.slice.call(document.querySelectorAll(s)); }
+
+  var prog = $('#prog'), nav = $('#nav');
+  var px = $$('[data-speed]').map(function (el) {
+    return { el: el, p: el.parentElement, s: parseFloat(el.getAttribute('data-speed')), r: parseFloat(el.getAttribute('data-range') || '0.18') };
+  });
+  var links = $$('.links a'), ids = ['home', 'about', 'production', 'products', 'capabilities', 'quality', 'contact'];
+  var secs = ids.map(function (id) { return document.getElementById(id); });
+  var jb = $('#jb'), jsteps = $('.j-steps'), steps = $$('.step'), stack = $$('.j-stack figure'), jcap = $('#jcap'), cur = 0;
+  var ticking = false;
+
+  function run() {
+    ticking = false;
+    var vh = window.innerHeight, y = window.pageYOffset;
+    var max = document.documentElement.scrollHeight - vh;
+    prog.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, y / max) : 0).toFixed(4) + ')';
+    nav.classList.toggle('scrolled', y > 40);
+
+    if (!rm.matches) {
+      var k = window.innerWidth < 760 ? 0.4 : 1;
+      for (var i = 0; i < px.length; i++) {
+        var it = px[i], b = it.p.getBoundingClientRect();
+        if (b.bottom < -300 || b.top > vh + 300) continue;
+        var c = b.top + b.height / 2 - vh / 2, m = b.height * it.r;
+        var t = Math.max(-m, Math.min(m, -c * it.s * k));
+        it.el.style.transform = 'translate3d(0,' + t.toFixed(1) + 'px,0)';
+      }
+    } else {
+      px.forEach(function (it) { it.el.style.transform = ''; });
+    }
+
+    var act = '';
+    for (var j = 0; j < secs.length; j++) {
+      if (!secs[j]) continue;
+      var r = secs[j].getBoundingClientRect();
+      if (r.top <= vh * 0.4 && r.bottom > vh * 0.4) { act = ids[j]; break; }
+    }
+    links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + act); });
+
+    if (jb && jsteps) {
+      var jr = jsteps.getBoundingClientRect();
+      if (jr.bottom > -200 && jr.top < vh + 200) {
+        var p = Math.max(0, Math.min(1, (vh * 0.5 - jr.top) / jr.height));
+        jsteps.style.setProperty('--p', p.toFixed(3));
+        var best = 0, bd = 1e9;
+        steps.forEach(function (s, i) {
+          var sb = s.getBoundingClientRect(), d = Math.abs(sb.top + sb.height / 2 - vh * 0.5);
+          if (d < bd) { bd = d; best = i; }
+        });
+        if (best !== cur) {
+          cur = best;
+          steps.forEach(function (s, i) { s.classList.toggle('act', i === best); });
+          stack.forEach(function (f, i) { f.classList.toggle('on', i === best); });
+          if (jcap) jcap.textContent = steps[best].getAttribute('data-cap');
+        }
+      }
+    }
+  }
+  function req() { if (!ticking) { ticking = true; requestAnimationFrame(run); } }
+  window.addEventListener('scroll', req, { passive: true });
+  window.addEventListener('resize', req);
+  window.addEventListener('load', req);
+  run();
+
+  /* Reveal saat masuk layar */
+  var rv = $$('.rv, .sp'), rc = $$('.rv-clip');
+  function showAll() { rv.concat(rc).forEach(function (e) { e.classList.add('in'); }); }
+  if ('IntersectionObserver' in window && !rm.matches) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    rv.forEach(function (e) { io.observe(e); });
+    /* Elemen dengan clip-path memakai ambang 0: bagian atasnya yang terlihat sudah cukup untuk memicu */
+    var io2 = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io2.unobserve(e.target); } });
+    }, { threshold: 0, rootMargin: '0px 0px -10% 0px' });
+    rc.forEach(function (e) { io2.observe(e); });
+  } else { showAll(); }
+
+  /* Hitung naik pada angka kapasitas */
+  var cnt = $$('.cnt');
+  if ('IntersectionObserver' in window && !rm.matches) {
+    var co = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (!e.isIntersecting) return;
+        co.unobserve(e.target);
+        var el = e.target, to = parseInt(el.getAttribute('data-count'), 10), t0 = null;
+        function f(ts) {
+          if (t0 === null) t0 = ts;
+          var q = Math.min(1, (ts - t0) / 1600), v = Math.round(to * (1 - Math.pow(1 - q, 3)));
+          el.textContent = v.toLocaleString('id-ID');
+          if (q < 1) requestAnimationFrame(f);
+        }
+        requestAnimationFrame(f);
+      });
+    }, { threshold: 0.6 });
+    cnt.forEach(function (e) { co.observe(e); });
+  }
+
+  /* Menu mobile */
+  var burger = $('#burger'), menu = $('#menu');
+  burger.addEventListener('click', function () {
+    var open = menu.hidden;
+    menu.hidden = !open;
+    nav.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', String(open));
+    burger.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu');
+  });
+  menu.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') { menu.hidden = true; nav.classList.remove('open'); burger.setAttribute('aria-expanded', 'false'); }
+  });
+
+  /* Salin email */
+  var copy = $('#copy'), copied = $('#copied'), addr = $('#mailaddr');
+  copy.addEventListener('click', function () {
+    var txt = addr.textContent;
+    function ok() { copy.textContent = 'Tersalin'; copied.textContent = 'Email tersalin'; setTimeout(function () { copy.textContent = 'Salin email'; }, 2000); }
+    function fallback() {
+      var r = document.createRange(); r.selectNodeContents(addr);
+      var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+      copy.textContent = 'Teks terpilih'; setTimeout(function () { copy.textContent = 'Salin email'; }, 2000);
+    }
+    try { navigator.clipboard.writeText(txt).then(ok, fallback); } catch (err) { fallback(); }
+  });
+})();
+</script>
+</body>
+</html>
